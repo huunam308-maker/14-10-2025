@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e90ff, #00bfff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+.container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #1e90ff;
+  font-size: 24px;
+}
+
+.btn-logout {
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-logout:hover {
+  background: #e03e3f;
+}
+
+.form-section {
+  margin-bottom: 25px;
+}
+
+.form-section h2 {
+  margin-bottom: 10px;
+  color: #1e90ff;
+}
+
+#userForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#userForm input {
+  flex: 1 1 calc(33.333% - 10px);
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #b0c4de;
+}
+
+#userForm button {
+  flex: 1 1 100%;
+  background: #1e90ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#userForm button:hover {
+  background: #187bcd;
+}
+
+.table-section h2 {
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+th {
+  background: #f0f8ff;
+  color: #1e90ff;
+}
+
+.action-btn {
+  background: #1e90ff;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: 0.2s;
+}
+
+.action-btn:hover {
+  background: #187bcd;
+}
+
+.delete-btn {
+  background: #ff4d4f;
+}
+
+.delete-btn:hover {
+  background: #e03e3f;
+}
